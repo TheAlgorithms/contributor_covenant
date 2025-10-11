@@ -33,6 +33,7 @@ Begynner, https://github.com/marcker/begynner
 Bionode, https://www.bionode.io/
 BioSigKit, https://github.com/hooman650/BioSigKit
 bitmath, https://github.com/tbielawa/bitmath/
+Bootstrap, https://github.com/twbs/bootstrap
 BootstrapVue, https://github.com/bootstrap-vue/bootstrap-vue
 BoxBilling, https://boxbilling.org/
 Bridge.NET, https://bridge.net/
@@ -112,6 +113,7 @@ Flickr, https://blog.flickr.net/en/2022/02/14/safer-internet-day-and-open-source
 Freedomotic, https://github.com/freedomotic/freedomotic
 friends, https://github.com/JacobEvelyn/friends
 Fukuzatsu, https://gitlab.com/coraline/fukuzatsu/tree/master
+funKounter, https://github.com/lucliscio/fankounter
 Funky Penguin's Geek Cookbook,https://geek-cookbook.funkypenguin.co.nz/community/code-of-conduct/
 Gatsby, https://github.com/gatsbyjs/gatsby
 GDS, https://github.com/alphagov
@@ -132,6 +134,14 @@ Google, https://opensource.google/docs/releasing/template/CODE_OF_CONDUCT/
 GorangoCSS, https://gorangocss.kawanua.id/codeofconduct/
 GoReleaser, https://github.com/goreleaser/goreleaser
 Grape, https://github.com/ruby-grape/grape
+GraphQL Code Generator, https://github.com/dotansimha/graphql-code-generator
+GraphQL Tools, https://github.com/ardatan/graphql-tools
+GraphQL Config, https://github.com/kamilkisiela/graphql-config
+GraphQL Inspector, https://github.com/kamilkisiela/graphql-inspector
+GraphQL Mesh, https://github.com/Urigo/graphql-mesh
+GraphQL Scalars, https://github.com/Urigo/graphql-scalars
+GraphQL ESLint, https://github.com/dotansimha/graphql-eslint
+GraphQL Modules, https://github.com/Urigo/graphql-modules
 Grav CMS, https://github.com/getgrav/grav
 Gremlins tracker for Visual Studio Code, https://github.com/nhoizey/vscode-gremlins
 Growing Devs, https://github.com/growingdevs/growingdevs.github.io
@@ -150,6 +160,7 @@ Hotels.com, https://github.com/HotelsDotCom
 HTML5 Boilerplate, https://github.com/h5bp/html5-boilerplate
 HTTPicnic, https://github.com/henry-anderson/HTTPicnic
 HTTPotion, https://github.com/myfreeweb/httpotion
+Huh? Dictionary, https://github.com/Yaacoub/Huh-Dictionary
 H2O Wave, https://github.com/h2oai/wave
 icepyx, https://github.com/icesat2py/icepyx
 if me, https://github.com/ifmeorg/ifme
@@ -187,12 +198,14 @@ Mailchain, https://github.com/mailchain/mailchain
 Mapbox, https://github.com/mapbox
 Mailspring, https://github.com/Foundry376/Mailspring
 Marc Bernard Tools, https://github.com/Marc-Bernard-Tools/MBT-Base
+Mastodon, https://github.com/mastodon/mastodon
 Mattermost, https://github.com/mattermost
 Maximilian, https://github.com/WillLiu360/maximilian
 Marquez, https://github.com/MarquezProject/marquez
 Mensa, https://github.com/jordanekay/Mensa
 Meridian, https://github.com/nicholaswyoung/meridian
 Metasploit, https://github.com/rapid7/metasploit-framework
+Monkey Type, https://github.com/monkeytypegame/monkeytype/
 Mono, https://github.com/mono/mono
 Monsti CMS, http://monsti.org/
 Moya, https://github.com/Moya/Moya
@@ -205,6 +218,7 @@ Navidrome Music Server, https://www.navidrome.org/
 NColony, https://github.com/ncolony/ncolony
 Neos, https://www.neos.io/
 Nerd Fonts, https://github.com/ryanoasis/nerd-fonts
+NetworkReachability, https://reachability.tools
 NGINX, https://github.com/nginxinc/kic-reference-architectures
 Nodejs Africa, https://nodejs.africa/
 Node.js, https://github.com/nodejs
@@ -237,6 +251,7 @@ Pexip - Video Conferencing SDK, https://github.com/pexip/pexkit-sdk
 pg_chameleon - MySQL to PostgreSQL replica, https://github.com/the4thdoctor/pg_chameleon
 phpMyAdmin, https://www.phpmyadmin.net/
 PHPStan, https://phpstan.org/
+Phylum CI, https://github.com/phylum-dev/phylum-ci
 pimutils, https://pimutils.org/coc/
 PiVPN, https://github.com/pivpn/pivpn
 Pixi.js Haxe Externs, https://github.com/pixijs/pixi-haxe
@@ -373,3 +388,4 @@ xterm.js, https://github.com/xtermjs/xterm.js
 yargs, https://github.com/bcoe/yargs
 Your First PR, https://github.com/yourfirstpr/
 ZoneMinder, https://github.com/ZoneMinder/
+AB3C, https://ab3c.org.br/
